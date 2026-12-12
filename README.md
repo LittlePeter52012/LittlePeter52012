@@ -1,25 +1,15 @@
-# Hi, I'm Slava Tang
+### Hi there
 
-Building developer tooling, MCP integrations, and multilingual workflow utilities.
+I build small tools for AI coding agents.
 
-## AI Subscriptions & API Compute
+**AI subscriptions & API relay** — if you need one, see [shop.slavastation.com](https://shop.slavastation.com/?lang=en).
 
-If you need reliable AI subscriptions or pay-as-you-go API access, I run a self-service storefront with 24/7 auto-delivery:
-
-- **Storefront**: [https://shop.slavastation.com/](https://shop.slavastation.com/) ([中文](https://shop.slavastation.com/?lang=zh) · [English](https://shop.slavastation.com/?lang=en) · [Русский](https://shop.slavastation.com/?lang=ru))
-- **Coverage**: ChatGPT / Codex, Claude / SubAPIs (for Claude Code & CLI), Gemini, Grok & Cursor — dedicated accounts or redemption codes, no shared logins.
-- **Payment**: USDT (on-chain, worldwide) & Alipay · Instant delivery & order lookup.
-- **Support**: `shop@slavastation.com`
-
-> 有需要 ChatGPT / Codex、Claude (SubAPIs)、Gemini、Grok / Cursor 订阅或 API 算力的朋友，可直接访问 **[Slava AI 算力站](https://shop.slavastation.com/?lang=zh)** 自助下单（支付宝 / USDT，24h 自动发货）。
+> 有需要 AI 订阅或 API 中转的朋友，可以看看 [Slava AI 算力站](https://shop.slavastation.com/?lang=zh)。
 >
-> Если нужны подписки ChatGPT / Codex, Claude (SubAPIs), Gemini, Grok / Cursor или API-кредиты — заходите на **[Slava AI Вычисления](https://shop.slavastation.com/?lang=ru)** (автовыдача 24/7, оплата USDT / Alipay).
+> Подписки на ИИ-сервисы и доступ к API через прокси: [Slava AI](https://shop.slavastation.com/?lang=ru).
 
-## Selected Open-Source Projects
+**Open-source tools**
 
-- [agent-sync](https://github.com/LittlePeter52012/agent-sync) — Sync skills, MCP servers, and rules across coding agents
-- [skill-router](https://github.com/LittlePeter52012/skill-router) — Fast local skill routing engine for AI coding agents
-- [wolai-mcp](https://github.com/LittlePeter52012/wolai-mcp) — MCP server for Wolai knowledge bases
-- [tunnel](https://github.com/LittlePeter52012/tunnel) — Smart SSH port-forwarding CLI with automatic network detection
-- [manggo-plugin-trilingual](https://github.com/LittlePeter52012/manggo-plugin-trilingual) — Chinese / English / Russian translation & Russian stress study plugin for Manggo
-- [todoist-mcp-helper](https://github.com/LittlePeter52012/todoist-mcp-helper) — MCP server for Todoist task workflows
+- [agent-sync](https://github.com/LittlePeter52012/agent-sync) — keep Skills, MCP servers and rules in sync across coding agents from one private Hub
+- [skill-router](https://github.com/LittlePeter52012/skill-router) — fast local skill routing for AI coding agents
+- [wolai-mcp](https://github.com/LittlePeter52012/wolai-mcp) — MCP server for Wolai (我来) notes and databases
