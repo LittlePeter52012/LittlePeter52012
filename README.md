@@ -13,3 +13,4 @@ I build small tools for AI coding agents.
 - [agent-sync](https://github.com/LittlePeter52012/agent-sync) — keep Skills, MCP servers and rules in sync across coding agents from one private Hub
 - [skill-router](https://github.com/LittlePeter52012/skill-router) — fast local skill routing for AI coding agents
 - [wolai-mcp](https://github.com/LittlePeter52012/wolai-mcp) — MCP server for Wolai (我来) notes and databases
+- [tunnel](https://github.com/LittlePeter52012/tunnel) — SSH port forwarding that picks the LAN or remote host for you (`brew install LittlePeter52012/tap/tunnel`)
