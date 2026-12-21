@@ -12,7 +12,7 @@ I build small, local-first tools for developers running multiple AI coding agent
 
 ## Local-First Agent Toolkit
 
-*Configure once. Work across agents. Stay in control.*
+*Configure once. Work across agents. Stay in control.* · **[Official Website ↗](https://littlepeter52012.github.io/)**
 
 Create your private **Agent Hub** with `agent-sync init`, share your setup across coding agents with [agent-sync](https://github.com/LittlePeter52012/agent-sync), and let [agent-watchdog](https://github.com/LittlePeter52012/agent-watchdog) wake your reviewer when work finishes or needs attention. Optional companion: [skill-router](https://github.com/LittlePeter52012/skill-router) routes 300+ local Skills in `<50ms`.
 
