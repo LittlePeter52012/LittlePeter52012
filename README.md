@@ -15,13 +15,13 @@ I build small, local-first open-source tools for developers working with AI codi
 *Configure once. Work across agents. Stay in control.*
 
 <p align="center">
-  <a href="https://littlepeter52012.github.io/agent-toolkit/">
+  <a href="https://agenttools.cc/">
     <img alt="Local-First Agent Toolkit — One quiet desk for all your AI coding assistants" src="assets/toolkit-series-en.png" width="100%">
   </a>
 </p>
 
 <p align="center">
-  <a href="https://littlepeter52012.github.io/agent-toolkit/"><img alt="Toolkit Website" src="https://img.shields.io/badge/Series%20Website-agent--toolkit-0d9488?style=flat-square"></a>
+  <a href="https://agenttools.cc/"><img alt="Toolkit Website" src="https://img.shields.io/badge/Series%20Website-agenttools.cc-0d9488?style=flat-square"></a>
   <a href="https://github.com/LittlePeter52012/agent-sync"><img alt="agent-sync" src="https://img.shields.io/badge/agent--sync-AGPL--3.0-2563eb?style=flat-square"></a>
   <a href="https://github.com/LittlePeter52012/agent-watchdog"><img alt="agent-watchdog" src="https://img.shields.io/badge/agent--watchdog-AGPL--3.0-0d9488?style=flat-square"></a>
   <a href="https://github.com/LittlePeter52012/skill-router"><img alt="skill-router" src="https://img.shields.io/badge/skill--router-MIT-d97706?style=flat-square"></a>
@@ -34,7 +34,7 @@ I build small, local-first open-source tools for developers working with AI codi
 | Supervise long-running agents & wake reviewers when idle (queues when a draft is detected) | [agent-watchdog](https://github.com/LittlePeter52012/agent-watchdog) | Open Source · zero deps |
 | Route 300+ local `SKILL.md` files in `<50ms` | [skill-router](https://github.com/LittlePeter52012/skill-router) (`skrt`) | Open Source · optional |
 
-> **Your configuration always stays yours.** Public repositories ship only generic tools and starter templates; your Hub stays private on your machine and credentials stay in each product's own auth store. Dedicated series website: **[littlepeter52012.github.io/agent-toolkit ↗](https://littlepeter52012.github.io/agent-toolkit/)**
+> **Your configuration always stays yours.** Public repositories ship only generic tools and starter templates; your Hub stays private on your machine and credentials stay in each product's own auth store. Dedicated series website: **[agenttools.cc ↗](https://agenttools.cc/)**
 
 ### Other open-source tools
 
