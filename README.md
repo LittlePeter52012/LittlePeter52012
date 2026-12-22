@@ -23,8 +23,8 @@ I build small, local-first open-source tools for developers working with AI codi
 <p align="center">
   <a href="https://agenttools.cc/"><img alt="Toolkit Website" src="https://img.shields.io/badge/Website-agenttools.cc-0d9488?style=flat-square"></a>
   <a href="https://github.com/LittlePeter52012/agent-toolkit"><img alt="agent-toolkit" src="https://img.shields.io/badge/Series%20Hub-agent--toolkit-0f172a?style=flat-square"></a>
-  <a href="https://github.com/LittlePeter52012/agent-sync"><img alt="agent-sync" src="https://img.shields.io/badge/agent--sync-AGPL--3.0-2563eb?style=flat-square"></a>
-  <a href="https://github.com/LittlePeter52012/agent-watchdog"><img alt="agent-watchdog" src="https://img.shields.io/badge/agent--watchdog-AGPL--3.0-0d9488?style=flat-square"></a>
+  <a href="https://github.com/LittlePeter52012/agent-sync"><img alt="agent-sync" src="https://img.shields.io/badge/agent--sync-Apache--2.0-2563eb?style=flat-square"></a>
+  <a href="https://github.com/LittlePeter52012/agent-watchdog"><img alt="agent-watchdog" src="https://img.shields.io/badge/agent--watchdog-Apache--2.0-0d9488?style=flat-square"></a>
   <a href="https://github.com/LittlePeter52012/skill-router"><img alt="skill-router" src="https://img.shields.io/badge/skill--router-MIT-d97706?style=flat-square"></a>
 </p>
 
