@@ -33,7 +33,7 @@ I build small, local-first open-source tools for developers working with AI codi
 | Series overview, unified UI spec (`DESIGN.md`) & website | [agent-toolkit](https://github.com/LittlePeter52012/agent-toolkit) | Live at [agenttools.cc](https://agenttools.cc/) |
 | Keep Skills, MCP definitions, and rules in one local Hub | [Agent Hub Template](https://github.com/LittlePeter52012/agent-sync/tree/main/templates/hub) | **Private** (`agent-sync init`) |
 | Sync configuration cleanly across Claude Code, Codex, Cursor, Antigravity & more | [agent-sync](https://github.com/LittlePeter52012/agent-sync) | Zero deps · dry-run first |
-| Let a second AI audit your worker agent & send back missed items until done | [agent-watchdog](https://github.com/LittlePeter52012/agent-watchdog) | Zero deps · portable `SKILL.md` |
+| CLI wakes a 2nd AI to audit requirements & return gaps per rule (passes or escalates after 2 tries) | [agent-watchdog](https://github.com/LittlePeter52012/agent-watchdog) | Zero deps · portable `SKILL.md` |
 | Route 300+ synced local `SKILL.md` files in `<50ms` | [skill-router](https://github.com/LittlePeter52012/skill-router) (`skrt`) | Single Go binary · optional |
 
 ### Other open-source tools
